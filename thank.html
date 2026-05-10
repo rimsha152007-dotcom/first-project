@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(#f4b53f);
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 40px 50px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .card h1 {
+      color: #2d8f2d;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .card a {
+      text-decoration: none;
+      background: #000;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .card a:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Thank You for Shopping!</h1>
+    <p>Your order has been placed successfully.</p>
+    <a href="index.html">Continue Shopping</a>
+  </div>
+   <!-- Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    localStorage.removeItem("cart");
+    </script>
+</body>
+</html>

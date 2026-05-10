@@ -1,0 +1,231 @@
+{
+     "sections": {
+          "summer": [
+               {
+                    "id": 1,
+                    "name": "Cotton T-Shirt",
+                    "price": 1500,
+                    "description": "comfy,stylish,ready to wear"
+               },
+               {
+                    "id": 2,
+                    "name": "Linen Shirt",
+                    "price": 2000,
+                    "description": "soft white pink printed shirt"
+               },
+               {
+                    "id": 3,
+                    "name": "lawn embrioded suit",
+                    "price": 3000,
+                    "description": "lawn black suit with handmade beautiful white embroidery"
+               },
+               {
+                    "id": 4,
+                    "name": "Cotton Trouser black ",
+                    "price": 1500,
+                    "description": "perfectly cuts ,3 meter length"
+               },
+               {
+                    "id": 5,
+                    "name": "embrioded duppta",
+                    "price": 1500,
+                    "description": "lawn golden duppta with handmade beautiful  peach embroidery"
+               },
+               {
+                    "id": 6,
+                    "name": "lawn suit 01 (pink colour)",
+                    "price": 15000,
+                    "description": "soft,stylish, pink printed 3 piece suit"
+               },
+               {
+                    "id": 7,
+                    "name": "lawn suit 02 (yellow colour)",
+                    "price": 1500,
+                    "description": "soft,stylish, yellowish printed 3 piece suit "
+               },
+               {
+                    "id": 8,
+                    "name": "lawn suit 03 (Black colour)",
+                    "price": 15000,
+                    "description": "soft,stylish, black  printed with embroidery 3 piece suit"
+               },
+               {
+                    "id": 9,
+                    "name": "lawn trouser (Navi blue colour)",
+                    "price": 1500,
+                    "description": "soft,stylish"
+               },
+               {
+                    "id": 10,
+                    "name": "lawn frok  (yellow colour)",
+                    "price": 1500,
+                    "description": "soft,stylish, yellowish frok  "
+               },
+               {
+                    "id": 11,
+                    "name": "lawn suit 04 (pestel colour)",
+                    "price": 1500,
+                    "description": "Floral print,pestel printed 3 piece suit "
+               },
+               {
+                    "id": 12,
+                    "name": "kashmri shall with short kurtti ",
+                    "price": 1500,
+                    "description": "soft,stylish,fabric with culture  "
+               },
+               {
+                    "id": 13,
+                    "name": "lawn suit 05 (Green colour)",
+                    "price": 1500,
+                    "description": "Elevate your style with beautiful green 2 pieces embriodery"
+               }
+          ],
+          "winter": [
+               {
+                    "id": 14,
+                    "name": "Hoodie blue ",
+                    "price": 30
+               },
+               {
+                    "id": 15,
+                    "name": "Wool Jacket",
+                    "price": 45
+               },
+               {
+                    "id": 16,
+                    "name": "Gloves",
+                    "price": 300
+               },
+               {
+                    "id": 17,
+                    "name": "puffer jacket",
+                    "price": 3000
+               },
+               {
+                    "id": 18,
+                    "name": "khadder shawal",
+                    "price": 2000
+               },
+               {
+                    "id": 19,
+                    "name": "long courts",
+                    "price": 5000
+               },
+               {
+                    "id": 20,
+                    "name": "Denim jackets",
+                    "price": 7000
+               },
+               {
+                    "id": 21,
+                    "name": "cotton 3 piece suit ",
+                    "price": 4000
+               },
+               {
+                    "id": 22,
+                    "name": "wool shirt",
+                    "price": 3000
+               },
+               {
+                    "id": 23,
+                    "name": "Brown jacket ",
+                    "price": 6000
+               },
+               {
+                    "id": 24,
+                    "name": "Hoodie Maheroon",
+                    "price": 3000
+               },
+               {
+                    "id": 25,
+                    "name": "shirt,Trouser",
+                    "price": 5000
+               }
+          ],
+          "kids": [
+               {
+                    "id": 26,
+                    "name": "Kids Shirt",
+                    "price": 10
+               },
+               {
+                    "id": 27,
+                    "name": "Kids Shorts",
+                    "price": 12
+               },
+               {
+                    "id": 28,
+                    "name": "upper",
+                    "price": 9000
+               },
+               {
+                    "id": 29,
+                    "name": "Romper",
+                    "price": 5000
+               },
+               {
+                    "id": 30,
+                    "name": " wollen caps",
+                    "price": 2000
+               },
+               {
+                    "id": 31,
+                    "name": "plush Romper",
+                    "price": 10000
+               },
+               {
+                    "id": 32,
+                    "name": "pant",
+                    "price": 1000
+               },
+               {
+                    "id": 33,
+                    "name": "shorts",
+                    "price": 1000
+               },
+               {
+                    "id": 34,
+                    "name": "leather jacket",
+                    "price": 3000
+               },
+               {
+                    "id": 35,
+                    "name": "socks",
+                    "price": 500
+               }
+          ]
+     },
+     "wishlist": [
+          {
+               "section": "kids",
+               "product": "socks",
+               "price": 500
+          }
+     ],
+     "orders": [
+          {
+               "section": "kids",
+               "product": "socks",
+               "quantity": 3,
+               "total": 1500
+          },
+          {
+               "section": "kids",
+               "product": "socks",
+               "quantity": 3,
+               "total": 1500
+          },
+          {
+               "section": "summer",
+               "product": "Linen Shirt",
+               "quantity": 2,
+               "total": 4000
+          },
+          {
+               "section": "summer",
+               "product": "Linen Shirt",
+               "quantity": 2,
+               "total": 4000
+          }
+     ]
+}
